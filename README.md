@@ -1,19 +1,26 @@
 # Mint Money — EMI Planner
 
-A responsive React loan EMI calculator built for the Credit Samadhaan sample assignment. Change the loan amount, annual interest rate, and tenure to estimate the monthly EMI, total interest, principal share, and total repayment.
+A responsive React loan EMI calculator built for the Credit Samadhaan sample assignment. Enter a loan amount, annual interest rate, and tenure to estimate the monthly EMI, total interest, and total repayment.
 
-## Run locally
+## Live demo
 
-Requires Node.js 20.19+ or 22.12+.
+[Open the EMI calculator](https://thepranav7.github.io/emi-calculator/)
+
+## Project files
+
+- [`emi-calculator-project.zip`](./emi-calculator-project.zip) — downloadable React/Vite source project, including its README and GitHub Pages workflow.
+- The HTML, JavaScript, CSS, and favicon in this repository's root are the published static build served by GitHub Pages from the `main` branch.
+
+## Run the source project locally
+
+Requires Node.js 20.19+ or 22.12+. Extract the ZIP, open the extracted project folder, then run:
 
 ```bash
 npm install
 npm run dev
 ```
 
-Create a production build with `npm run build`. The finished site is a static Vite app. GitHub Pages deployment is configured in `.github/workflows/deploy-pages.yml`: set the repository's Pages source to **GitHub Actions**, then each push to `main` builds and publishes `dist`. The project also works on Vercel with build command `npm run build` and output directory `dist`. No environment variables are needed.
-
-The repository includes a downloadable source archive at [`emi-calculator-project.zip`](./emi-calculator-project.zip).
+Create a production build with `npm run build`. The source project also includes a GitHub Actions workflow for deploying its build from the source checkout. No environment variables are needed.
 
 ## Calculation
 
