@@ -2,9 +2,10 @@
 
 A responsive React loan EMI calculator built for the Credit Samadhaan sample assignment. Enter a loan amount, annual interest rate, and tenure to estimate the monthly EMI, total interest, and total repayment.
 
-## Live demo
+## Live demos
 
-[Open the EMI calculator](https://thepranav7.github.io/emi-calculator/)
+- [Vercel](https://emi-calculator-six-phi.vercel.app/)
+- [GitHub Pages](https://thepranav7.github.io/emi-calculator/)
 
 ## Project files
 
